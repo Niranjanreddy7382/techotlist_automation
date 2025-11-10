@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Test Execution Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #8dec99, #82f3a4);
+      color: rgb(9, 166, 194);
+      padding: 20px;
+      margin: 0;
+    }
+    /* Dashboard header */
+    .dashboard-header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    /* Container for the test buttons (fixed on the viewport with a high z-index) */
+    .test-buttons {
+      position: fixed;
+      top: 22%;
+      right: 1.9%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 1000; /* Ensure it stays on top */
+      background: rgba(234, 240, 233, 0.9);
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(150, 58, 58, 0.3);
+    }
+    /* Group each button with its details */
+    .button-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .button-group button {
+      padding: 10px 10px;
+      background: #30a103;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .button-group button:hover {
+      background: #218838;
+    }
+    .button-group ul {
+      margin: 0;             /* Remove default margin */
+      padding-left: 10px;    /* Add spacing to the list */
+      list-style: disc;      /* Use disc bullets */
+    }
+    /* Main container for chart and table */
+    .container {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .chart-container {
+      width: 280px;
+      height: 300px;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+    }
+    table {
+      width: 700px;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 20px;
+      margin: auto;
+      margin-right: 100px;
+      overflow: hidden;
+      color: black;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background: #573afa;
+      color: white;
+    }
+    .delete-btn {
+      background: #dc3545;
+      padding: 10px 15px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+      color: white;
+    }
+    .delete-btn:hover {
+      background: #c82333;
+    }
+  </style>
+</head>
+<body>
+  <!-- Dashboard Header -->
+  <div>
+    <h1 style="text-align:center;">Test Execution Dashboard</h1>
+  </div>
+
+  <!-- Fixed Test Buttons Container -->
+  <div class="test-buttons">
+    <h1 style="text-align: center;">TECHOTLIST TESTS</h1>
+    <div class="button-group">
+      <button onclick="runTestMarketer()">Run Marketer Test</button>
+      <ul>
+        <li>Click here to run TECHOTLIST MARKETER Module.</li>
+      </ul>
+    </div>
+    <div class="button-group">
+      <button onclick="runTestRecruiter()">Run Recruiter Test</button>
+      <ul>
+        <li>Click here to run TECHOTLIST RECRUITER Module.</li>
+      </ul>
+    </div>
+    <div class="button-group">
+        <button onclick="runTestAdmin()">Run Admin Test</button>
+        <ul>
+          <li>Click here to run TECHOTLIST ADMIN Module.</li>
+        </ul>
+      </div>
+  </div>
+
+  <!-- Main Content Container -->
+  <div class="container">
+    <!-- Pie Chart Container -->
+    <div class="chart-container">
+      <canvas id="testResultsChart"></canvas>
+    </div>
+    
+    <!-- Test Reports Table -->
+    <div>
+      <h2 style="text-align: center;">Test Reports</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Report Title</th>
+            <th>Status</th>
+            <th>Generated At</th>
+            <th>View Report</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for report in reports %}
+            <tr>
+              <td>{{ report.title }}</td>
+              <td>{{ report.status }}</td>
+              <td>{{ report.created_at|date:"Y-m-d H:i:s" }}</td>
+              <td>
+                {% if report.file %}
+                  <a href="{{ MEDIA_URL }}{{ report.file }}" target="_blank">View Report</a>
+                {% else %}
+                  No Report
+                {% endif %}
+              </td>
+              <td>
+                <button class="delete-btn" onclick="deleteReport({{ report.id }})">Delete</button>
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    // Function to run the Marketer Test
+    function runTestMarketer() {
+      fetch("{% url 'run_tests_marketer' %}", {
+        method: "POST",
+        headers: { 
+          "Content-Type": "application/x-www-form-urlencoded",
+          "X-CSRFToken": "{{ csrf_token }}"
+        }
+      })
+      .then(response => response.json())
+      .then(data => {
+        if (data.status) {
+          alert("Marketer test status: " + data.status);
+          location.reload();
+        } else {
+          alert("Error: " + (data.error || "Unknown error"));
+        }
+      })
+      .catch(error => console.error("Error:", error));
+    }
+
+    // Function to run the Recruiter Test
+    function runTestRecruiter() {
+      fetch("{% url 'run_tests_recruiter' %}", {
+        method: "POST",
+        headers: { 
+          "Content-Type": "application/x-www-form-urlencoded",
+          "X-CSRFToken": "{{ csrf_token }}"
+        }
+      })
+      .then(response => response.json())
+      .then(data => {
+        if (data.status) {
+          alert("Recruiter test status: " + data.status);
+          location.reload();
+        } else {
+          alert("Error: " + (data.error || "Unknown error"));
+        }
+      })
+      .catch(error => console.error("Error:", error));
+    }
+
+    // Function to run the Admin Test
+    function runTestAdmin() {
+      fetch("{% url 'run_tests_admin' %}", {
+        method: "POST",
+        headers: { 
+          "Content-Type": "application/x-www-form-urlencoded",
+          "X-CSRFToken": "{{ csrf_token }}"
+        }
+      })
+      .then(response => response.json())
+      .then(data => {
+        if (data.status) {
+          alert("Admin test status: " + data.status);
+          location.reload();
+        } else {
+          alert("Error: " + (data.error || "Unknown error"));
+        }
+      })
+      .catch(error => console.error("Error:", error));
+    }
+
+
+    // Function to delete a report
+    function deleteReport(reportId) {
+      fetch(`/delete-report/${reportId}/`, {
+        method: "DELETE",
+        headers: { "X-CSRFToken": "{{ csrf_token }}" }
+      })
+      .then(response => response.json())
+      .then(data => {
+        if (data.status === "deleted") {
+          location.reload();
+        } else {
+          alert("Failed to delete report.");
+        }
+      });
+    }
+
+    // Function to load and render the pie chart
+    function loadChartData() {
+      fetch("{% url 'test_summary' %}")
+      .then(response => response.json())
+      .then(data => {
+        const ctx = document.getElementById('testResultsChart').getContext('2d');
+        new Chart(ctx, {
+          type: 'pie',
+          data: {
+            labels: ["Passed", "Failed", "Errors"],
+            datasets: [{
+              data: [data.passed, data.failed, data.errors],
+              backgroundColor: ["#28a745", "#dc3545", "#ffc107"]
+            }]
+          },
+          options: {
+            responsive: true,
+            plugins: {
+              legend: {
+                position: 'bottom'
+              },
+              // Built-in Chart.js title plugin
+              title: {
+                display: true,
+                text: 'Total Tests Overview',
+                color: 'black',
+                font: {
+                  size: 16,
+                  weight: 'bold'
+                },
+                padding: {
+                  top: 10,
+                  bottom: 20
+                }
+              }
+            }
+          }
+        });
+      })
+      .catch(error => console.error("Error fetching test results:", error));
+    }
+
+    // Initial load of the chart data
+    loadChartData();
+  </script>
+</body>
+</html>

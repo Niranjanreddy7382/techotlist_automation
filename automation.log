@@ -1,0 +1,253 @@
+2025-03-03 18:57:06,774 - INFO - Test started.
+2025-03-03 18:57:31,624 - INFO - Clicking the Profile link to Logout
+2025-03-03 18:57:31,943 - INFO - Successfully clicked the Profile Link to Logout
+2025-03-03 18:57:36,943 - INFO - Clicking the Logout Link
+2025-03-03 18:57:42,071 - INFO - Successfully Clicked the Logout Link
+2025-03-03 18:58:19,474 - INFO - Test started.
+2025-03-03 18:58:41,315 - INFO - Scrolling down the page
+2025-03-03 18:59:09,577 - INFO - Successfully Scrolled down and read the content
+2025-03-03 18:59:09,577 - INFO - Scrolling to the Top of the webpage
+2025-03-03 18:59:19,591 - INFO - Selecting the Yearly from drop down
+2025-03-03 18:59:24,703 - INFO - Selected element from Dropdown:Monthly
+2025-03-03 18:59:27,777 - INFO - Selected element from Dropdown:Weekly
+2025-03-03 18:59:30,847 - INFO - Selected element from Dropdown:Today
+2025-03-03 18:59:40,918 - INFO - Selected element from Dropdown:Yearly
+2025-03-03 18:59:43,981 - INFO - Selected element from Dropdown:Monthly
+2025-03-03 18:59:47,045 - INFO - Selected element from Dropdown:Weekly
+2025-03-03 18:59:50,103 - INFO - Selected element from Dropdown:Today
+2025-03-03 18:59:53,165 - INFO - Selected element from Dropdown:Yearly
+2025-03-03 18:59:56,247 - INFO - Selected element from Dropdown:Monthly
+2025-03-03 18:59:59,321 - INFO - Selected element from Dropdown:Weekly
+2025-03-03 19:00:02,389 - INFO - Selected element from Dropdown:Today
+2025-03-03 19:00:05,460 - INFO - Selected element from Dropdown:Yearly
+2025-03-03 19:00:08,528 - INFO - Selected element from Dropdown:Monthly
+2025-03-03 19:00:11,592 - INFO - Selected element from Dropdown:Weekly
+2025-03-03 19:00:14,652 - INFO - Selected element from Dropdown:Today
+2025-03-03 19:00:49,500 - INFO - Clicking My job_link
+2025-03-03 19:00:54,556 - INFO - Successfully Clicked the My Jobs Link in Dashboard
+2025-03-03 19:00:59,557 - INFO - Scrolling down the jobs page
+2025-03-03 19:01:17,428 - INFO - Successfully Scrolled down the jobs page
+2025-03-03 19:01:17,428 - INFO - Scrolling to the Top of the webpage
+2025-03-03 19:01:22,440 - INFO - Clicking and verifying the pagination
+2025-03-03 19:01:41,501 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:02:00,557 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:02:19,625 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:02:38,697 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:02:57,769 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:03:16,851 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:03:35,922 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:03:54,992 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:04:14,061 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:04:33,121 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:04:52,164 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:05:11,215 - INFO - Successfully CLicked and Verified the pagination
+2025-03-03 19:05:11,215 - INFO - Date Range: Oct 22,2024-Oct 28,2024
+2025-03-03 19:05:24,541 - INFO - clicked the apply filters button
+2025-03-03 19:05:29,584 - INFO - clicked the clear filters button
+2025-03-03 19:05:34,646 - INFO - clicked the confirm button to clear the filters
+2025-03-03 19:05:36,706 - INFO - Contract type selected : C2H
+2025-03-03 19:05:40,896 - INFO - clicked the apply filters button
+2025-03-03 19:05:40,923 - INFO - clicked the clear filters button
+2025-03-03 19:05:48,999 - INFO - Position type: Onsite
+2025-03-03 19:05:59,087 - INFO - status: Active
+2025-03-03 19:05:59,169 - INFO - clicked the apply filters button
+2025-03-03 19:06:29,544 - INFO - Clicking Active job links
+2025-03-03 19:06:57,494 - INFO - Successfully Scrolled down and read the content
+2025-03-03 19:06:57,495 - INFO - Scrolling to the Top of the webpage
+2025-03-03 19:08:43,488 - INFO - Clicking job views link
+2025-03-03 19:08:53,558 - INFO - Scrolling down the Job views page
+2025-03-03 19:09:17,837 - INFO - Successfully Scrolled down the Job views page
+2025-03-03 19:09:17,837 - INFO - Scrolling to the Top of the webpage
+2025-03-03 19:09:22,850 - INFO - Clicking and verifying the Job views pagination
+2025-03-03 19:09:25,894 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:09:33,931 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:09:42,280 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:09:50,325 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:09:58,371 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:10:06,416 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:10:14,464 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:10:22,511 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:10:30,555 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:10:38,592 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:10:46,640 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:10:54,690 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:11:02,737 - INFO - Successfully Clicked and verified the Job views pagination
+2025-03-03 19:11:37,957 - INFO - Clicking Applications Link
+2025-03-03 19:11:43,025 - INFO - Successfully Clicked the Applications Link
+2025-03-03 22:11:59,775 - INFO - Scrolling down the Applications page
+2025-03-04 10:36:47,727 - INFO - Clicking My Jobs Link
+2025-03-04 10:36:48,151 - INFO - Successfully clicked the My Jobs Link
+2025-03-04 10:36:53,154 - INFO - Entered Date Range: Oct 22,2024-Oct 28,2024
+2025-03-04 10:37:07,767 - INFO - clicking the apply filters button
+2025-03-04 10:37:07,797 - INFO - Successfully Clicked the Apply filters Button
+2025-03-04 10:37:12,799 - INFO - Clicking the clear filters button
+2025-03-04 10:37:13,084 - INFO - Successfully clicked the clear filters button
+2025-03-04 10:37:18,086 - INFO - Clicking the confirm button to clear the filters
+2025-03-04 10:37:18,156 - INFO - Successfully Clicked the confirm button and cleared the filters
+2025-03-04 10:37:20,160 - INFO - Contract type selected : C2H
+2025-03-04 10:37:20,311 - INFO - clicking the apply filters button
+2025-03-04 10:37:20,332 - INFO - Successfully clicked the Apply filters button
+2025-03-04 10:37:25,335 - INFO - clicking  the clear filters button
+2025-03-04 10:37:25,375 - INFO - Successfully Clicked the Clear filters button
+2025-03-04 10:37:28,377 - INFO - Clicking the Confirm button to clear the filters
+2025-03-04 10:37:28,451 - INFO - Successfully clicked the Clear button and cleared the filters
+2025-03-04 10:37:33,452 - INFO - Position type: Onsite
+2025-03-04 10:37:43,570 - INFO - clicking the apply filters button
+2025-03-04 10:37:43,632 - INFO - Successfully clicked the Apply filters button
+2025-03-04 10:37:48,633 - INFO - clicking  the clear filters button
+2025-03-04 10:37:48,669 - INFO - Successfully Clicked the Clear filters button
+2025-03-04 10:37:51,670 - INFO - Clicking the Confirm button to clear the filters
+2025-03-04 10:37:51,731 - INFO - Successfully clicked the Clear button and cleared the filters
+2025-03-04 10:37:56,732 - INFO - status: Active
+2025-03-04 10:37:56,836 - INFO - clicking the apply filters button
+2025-03-04 10:37:56,893 - INFO - Successfully Clicked the apply filtres button
+2025-03-04 10:38:01,894 - INFO - clicking  the clear filters button
+2025-03-04 10:38:01,920 - INFO - Successfully Clicked the Clear filters button
+2025-03-04 10:38:04,924 - INFO - Clicking the Confirm button to clear the filters
+2025-03-04 10:38:04,986 - INFO - Successfully clicked the Clear button and cleared the filters
+2025-03-04 10:38:47,894 - INFO - Clicking the My Jobs Link
+2025-03-04 10:38:53,100 - INFO - Successfully clicked the My Jobs Link
+2025-03-04 10:38:53,100 - INFO - Clicking the Post a Job Button
+2025-03-04 10:38:53,185 - INFO - Successfully Clicked the Post a Job Button
+2025-03-04 10:38:58,191 - INFO - Selected Job Type:Onsite
+2025-03-04 10:38:58,340 - INFO - Entered Job Title:Quality Analyst
+2025-03-04 10:38:58,548 - INFO - Selected Contract Type:C2H
+2025-03-04 10:38:58,679 - INFO - Selected state:New York
+2025-03-04 10:39:09,454 - INFO - Selected city:Fishers Island
+2025-03-04 10:39:19,795 - INFO - Entered Minimum Experience:7
+2025-03-04 10:39:19,966 - INFO - Entered Maximum Experience:9
+2025-03-04 10:39:20,137 - INFO - Entered Required Skills:Selenium
+2025-03-04 10:39:20,333 - INFO - Entered Job Description:This is a Quality Analyst position on Selenium with python.
+2025-03-04 10:39:20,961 - INFO - Clicking the Save Button
+2025-03-04 10:39:21,080 - INFO - Successfully Clicked the Save Button
+2025-03-04 10:39:59,462 - INFO - Clicking the My Jobs Link
+2025-03-04 10:39:59,673 - INFO - Successfully clicked the My Jobs Link
+2025-03-04 10:40:04,673 - INFO - Clicking the Edit Action
+2025-03-04 10:40:10,082 - INFO - Entered Company Name:Parsipanny Technologies Pvt Ltd
+2025-03-04 10:40:10,312 - INFO - Entered Number of Openings:5
+2025-03-04 10:40:10,487 - INFO - Entered Minimum rate per hour:40
+2025-03-04 10:40:10,600 - INFO - Entered Maximum Rate per Hour:50
+2025-03-04 10:40:10,707 - INFO - Clicking the Save Button
+2025-03-04 10:40:10,774 - INFO - Successfully Clicked the Save Button
+2025-03-04 10:40:53,633 - INFO - Clicking the My Jobs Link
+2025-03-04 10:40:53,849 - INFO - Successfully clicked the My Jobs Link
+2025-03-04 10:40:58,849 - INFO - Clicking the Copy Action
+2025-03-04 10:42:18,994 - INFO - clicking the jobseekers link
+2025-03-04 10:42:34,166 - INFO - Entered job title: Python Developer
+2025-03-04 10:42:44,360 - INFO - Clicking the apply filters
+2025-03-04 10:42:44,393 - INFO - Clicking the Clear filters button
+2025-03-04 10:42:44,487 - INFO - Clicking the confirm button to clear the filters
+2025-03-04 10:42:47,898 - INFO - Entered skills: python
+2025-03-04 10:42:58,070 - INFO - Clicking the apply filters
+2025-03-04 10:42:58,114 - INFO - Clicking the Clear filters button
+2025-03-04 10:42:58,145 - INFO - Clicking the confirm button to clear the filters
+2025-03-04 10:43:08,550 - INFO - Entered Experience: 8
+2025-03-04 10:43:09,480 - INFO - Clicking the apply filters
+2025-03-04 10:43:09,516 - INFO - Clicking the Clear filters button
+2025-03-04 10:43:09,562 - INFO - Clicking the confirm button to clear the filters
+2025-03-04 10:43:19,896 - INFO - Selected Visa status : H1B
+2025-03-04 10:43:30,048 - INFO - Clicking the apply filters
+2025-03-04 10:43:30,080 - INFO - Clicking the Clear filters button
+2025-03-04 10:43:30,127 - INFO - Clicking the confirm button to clear the filters
+2025-03-04 10:43:40,991 - INFO - Clicking state dropdown to select state
+2025-03-04 10:43:41,386 - INFO - Selecting city from dropdown
+2025-03-04 10:43:51,576 - INFO - Clicking the apply filters
+2025-03-04 10:43:51,624 - INFO - Clicking the Clear filters button
+2025-03-04 10:43:51,660 - INFO - Clicking the confirm button to clear the filters
+2025-03-04 10:44:07,533 - INFO - Clicking the Bookmarked Icon
+2025-03-04 10:44:35,636 - INFO - clicking the jobseekers link
+2025-03-04 10:44:50,837 - INFO - Scrolling down the candidate view page
+2025-03-04 10:45:25,844 - INFO - Successfully Scrolled down the candidate view page
+2025-03-04 10:45:25,844 - INFO - Scrolling to the Top of the webpage
+2025-03-04 10:45:30,857 - INFO - Clicking and verifying the Candidate view pagination
+2025-03-04 10:45:30,905 - INFO - Clicked and verified the candidate view pagination
+2025-03-04 10:45:35,947 - INFO - Clicked and verified the candidate view pagination
+2025-03-04 10:45:40,999 - INFO - Clicked and verified the candidate view pagination
+2025-03-04 10:45:46,045 - INFO - Clicked and verified the candidate view pagination
+2025-03-04 10:46:17,538 - INFO - CLicking the prospects link
+2025-03-04 10:46:22,698 - INFO - Scrolling down the Prospects page
+2025-03-04 10:46:47,371 - INFO - Successfully Scrolled down the prospects page
+2025-03-04 10:46:47,371 - INFO - Scrolling to the Top of the webpage
+2025-03-04 10:46:52,383 - INFO - Clicking and verifying the prospects pagination
+2025-03-04 10:46:52,429 - INFO - Clicked and verified the prospects pagination
+2025-03-04 10:46:57,463 - INFO - Clicked and verified the prospects pagination
+2025-03-04 10:47:02,505 - INFO - Clicked and verified the prospects pagination
+2025-03-04 10:47:07,543 - INFO - Clicked and verified the prospects pagination
+2025-03-04 10:47:12,545 - INFO - Entered company name: Bintech Group
+2025-03-04 10:47:12,669 - INFO - Clicked the apply filters button
+2025-03-04 10:47:12,838 - INFO - Clicking the clear button
+2025-03-04 10:47:12,887 - INFO - Successfully Clicked the clear button
+2025-03-04 10:47:17,888 - INFO - Selected role: Accounts Manager
+2025-03-04 10:47:23,035 - INFO - Clicked the apply filters button
+2025-03-04 10:47:28,057 - INFO - Clicked the refer prospect button
+2025-03-04 10:47:33,109 - INFO - Entered first name: Niranjan
+2025-03-04 10:47:33,262 - INFO - Entered last name: Reddy
+2025-03-04 10:47:33,385 - INFO - Entered email: vnr03021992+1122332211@gmail.com
+2025-03-04 10:47:33,541 - INFO - Job Title: Sales
+2025-03-04 10:47:33,665 - INFO - Selected role: Recruiter
+2025-03-04 10:47:33,797 - INFO - Entered company name: Bintech Group
+2025-03-04 10:47:33,905 - INFO - Entered linkedin url: https://linkedin.com/in/valmeti-niranjan-273b45122
+2025-03-04 10:47:34,086 - INFO - Clicking the save button
+2025-03-04 10:47:34,123 - INFO - Successfully Clicked the save button
+2025-03-04 10:48:09,782 - INFO - Clicked the Applications Link
+2025-03-04 10:48:09,907 - INFO - Clicked the applications button
+2025-03-04 10:48:09,907 - INFO - Scrolling down the Applications list page
+2025-03-04 10:48:38,666 - INFO - Successfully Scrolled down the Applications list page
+2025-03-04 10:48:38,666 - INFO - Scrolling to the Top of the webpage
+2025-03-04 10:48:43,675 - INFO - Clicking and verifying the Applications list pagination
+2025-03-04 10:48:43,713 - INFO - Successfully clicked and verified the Applications list pagination
+2025-03-04 10:48:43,753 - INFO - Successfully clicked and verified the Applications list pagination
+2025-03-04 10:48:51,757 - INFO - Clicking the View Applicants
+2025-03-04 10:48:51,826 - INFO - Successfully Clicked the View Applicants
+2025-03-04 10:49:01,828 - INFO - Entered Date Range:02/12/2025-02/13/2025
+2025-03-04 10:49:05,180 - INFO - Clicking the Apply Filters
+2025-03-04 10:49:05,228 - INFO - Successfully Clicked the Apply Filters
+2025-03-04 10:49:10,229 - INFO - Clicking the clear Button
+2025-03-04 10:49:10,270 - INFO - Successfully Clicked the Clear Button
+2025-03-04 10:49:10,270 - INFO - Clicking the Yes in Dialog box
+2025-03-04 10:49:10,475 - INFO - Successfully Clicked the Yes button in Dialog box
+2025-03-04 10:49:13,478 - INFO - Selected Candidate's visa status:OPT
+2025-03-04 10:49:16,592 - INFO - Clicking the Apply Filters
+2025-03-04 10:49:16,618 - INFO - Successfully Clicked the Apply Filters
+2025-03-04 10:49:18,620 - INFO - Clicking the clear Button
+2025-03-04 10:49:18,772 - INFO - Successfully Clicked the Clear Button
+2025-03-04 10:49:18,772 - INFO - Clicking the Yes in Dialog box
+2025-03-04 10:49:18,900 - INFO - Successfully Clicked the Yes button in Dialog box
+2025-03-04 10:49:21,902 - INFO - Entered Experience:11
+2025-03-04 10:49:22,000 - INFO - Clicking the Apply Filters
+2025-03-04 10:49:22,017 - INFO - Successfully Clicked the Apply Filters
+2025-03-04 10:49:24,023 - INFO - Clicking the clear Button
+2025-03-04 10:49:24,068 - INFO - Successfully Clicked the Clear Button
+2025-03-04 10:49:24,068 - INFO - Clicking the Yes in Dialog box
+2025-03-04 10:49:24,209 - INFO - Successfully Clicked the Yes button in Dialog box
+2025-03-04 10:49:27,210 - INFO - Clicking the resume download Action
+2025-03-04 10:49:28,084 - INFO - Successfully Clicked the Resume Download Action
+2025-03-04 10:49:33,086 - INFO - Clicking the Resume View Action
+2025-03-04 10:49:33,240 - INFO - Successfully Clicked the Resume View Action
+2025-03-04 10:50:03,702 - INFO - Clicking the Job Views Link
+2025-03-04 10:50:03,839 - INFO - Successfully Clicked the Job Views Link
+2025-03-04 10:50:06,841 - INFO - Scrolling down the job views page
+2025-03-04 10:50:31,191 - INFO - Successfully Scrolled down the job views page
+2025-03-04 10:50:31,191 - INFO - Scrolling to the Top of the webpage
+2025-03-04 10:50:36,202 - INFO - Clicking and verifying the job views pagination
+2025-03-04 10:50:36,244 - INFO - Successfully clicked and verified the job views pagination
+2025-03-04 10:50:36,282 - INFO - Successfully clicked and verified the job views pagination
+2025-03-04 10:50:36,323 - INFO - Successfully clicked and verified the job views pagination
+2025-03-04 10:50:44,325 - INFO - Clicking the View Jobs Button
+2025-03-04 10:50:44,422 - INFO - Successfully clicked the View Jobs Button
+2025-03-04 10:51:14,436 - INFO - Clicking the side bar
+2025-03-04 10:51:14,643 - INFO - Successfully Clicked the Side Bar
+2025-03-04 10:51:44,659 - INFO - Clicking the Image button to Change the color of the side bar
+2025-03-04 10:51:44,790 - INFO - Successfully Clicked the Image Button
+2025-03-04 10:51:49,793 - INFO - Clicking the colored side bar option
+2025-03-04 10:52:00,001 - INFO - Successfully Clicked the Colored side bar option
+2025-03-04 10:52:25,652 - INFO - Clicking the Image button to Change the color of the side bar
+2025-03-04 10:52:25,774 - INFO - Successfully Clicked the Image Button
+2025-03-04 10:52:30,781 - INFO - Clicking the Dark side bar option
+2025-03-04 10:52:40,944 - INFO - Successfully Clicked the Dark side bar option
+2025-03-04 10:53:06,360 - INFO - Clicking the Notifications Button
+2025-03-04 10:53:06,394 - INFO - Successfully Clicked the Notifications Button
+2025-03-04 10:53:41,801 - INFO - Clicking the Profile link to Logout
+2025-03-04 10:54:14,673 - INFO - Successfully clicked the Profile Link to Logout
+2025-03-04 10:54:19,675 - INFO - Clicking the Logout Link
+2025-03-04 10:54:24,838 - INFO - Successfully Clicked the Logout Link
